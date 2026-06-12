@@ -1,0 +1,16 @@
+Hotel Lamia
+Lamia
+castle view
+1
+40.000000
+low
+18/01/2026
+678
+Hotel Athena
+Athens
+No view
+2
+150.000000
+low
+30/09/2026
+777

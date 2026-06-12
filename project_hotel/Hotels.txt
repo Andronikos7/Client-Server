@@ -1,0 +1,108 @@
+12
+Hotel Palace
+Volos
+sea view
+1
+50
+low
+28/01/2026
+124
+
+Hotel Athena
+Athens
+No view
+1
+100
+low
+30/01/2026
+456
+
+Hotel Lamia
+Lamia
+castle view
+1
+40
+low
+18/01/2026
+678
+
+Hotel Athena
+Athens
+No view
+1
+100
+high
+27/07/2026
+968
+
+Hotel Palace
+Volos
+sea view
+1
+200
+high
+30/09/2026
+476
+
+Hotel Lamia
+Lamia
+castle view
+1
+80
+high
+18/06/2026
+345
+
+Hotel Lamia
+Lamia
+castle view
+2
+120
+low
+29/07/2026
+985
+
+Hotel Athena
+Athens
+No view
+2
+150
+low
+30/09/2026
+777
+
+Hotel Palace
+Volos
+sea view
+2
+70
+low
+15/08/2026
+257
+
+Hotel Lamia
+Lamia
+castle view
+2
+150
+high
+28/08/2026
+912
+
+Hotel Athena
+Athens
+No view
+2
+250
+high
+27/07/2026
+623
+
+Hotel Palace
+Volos
+no view
+2
+100
+high
+16/06/2026
+365
