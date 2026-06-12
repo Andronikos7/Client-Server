@@ -383,10 +383,7 @@ Book->hotels[i].location = malloc(size * sizeof(char));
 Book->hotels[i].name = malloc(size * sizeof(char));
 Book->hotels[i].room = malloc(N * sizeof(rooms_));
 
-Book->avail[i].description = malloc(size * sizeof(char));
-Book->avail[i].location = malloc(size * sizeof(char));
-Book->avail[i].name = malloc(size * sizeof(char));
-Book->avail[i].room = malloc(N * sizeof(rooms_));
+
 }
 
 for (int i = 0; i < N; i++) {
